@@ -1,0 +1,203 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Animated Gradient Background */
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #4facfe, #00f2fe);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Main Glass Container */
+.container {
+  width: 550px;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+/* Title Styling */
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Input Box */
+.inputBox {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.inputBox input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: 0.3s;
+}
+
+.inputBox input:focus {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* Add Button (Glow Effect) */
+.inputBox button {
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.inputBox button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 242, 254, 0.6);
+}
+
+/* Task List */
+.taskList {
+  list-style: none;
+  padding: 0;
+}
+
+/* Each Task Card */
+.taskList li {
+  background: rgba(255, 255, 255, 0.9);
+  margin-bottom: 15px;
+  padding: 15px 18px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Smooth entry animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.taskList li:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Read Task Style */
+.read {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: rgba(200, 200, 200, 0.6);
+}
+
+/* Unread Task Style */
+.unread {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Button Group */
+.btnGroup {
+  display: flex;
+  gap: 10px;
+}
+
+/* Toggle Button (Read/Unread) */
+.toggleBtn {
+  background: linear-gradient(135deg, #00c853, #43e97b);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggleBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0, 200, 83, 0.5);
+}
+
+/* Delete Button (Red Neon) */
+.deleteBtn {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.deleteBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(255, 65, 108, 0.6);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .inputBox {
+    flex-direction: column;
+  }
+
+  .inputBox button {
+    width: 100%;
+  }
+}

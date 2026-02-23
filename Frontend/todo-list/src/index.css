@@ -1,0 +1,114 @@
+/* Import Premium Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* CSS Reset + Global Setup */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root Variables (Easy Theme Control) */
+:root {
+  --primary: #4facfe;
+  --secondary: #00f2fe;
+  --danger: #ff4b2b;
+  --success: #00c853;
+  --text-dark: #1f2937;
+  --text-light: #f9fafb;
+  --glass: rgba(255, 255, 255, 0.15);
+}
+
+/* Base Body Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, #667eea, #764ba2, #4facfe);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Root Container (Vite default) */
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 15px;
+}
+
+/* Remove default button & input outline ugliness */
+button,
+input {
+  font-family: inherit;
+  outline: none;
+  border: none;
+}
+
+/* Better button defaults */
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Input global styling */
+input {
+  transition: all 0.25s ease;
+}
+
+/* Scrollbar Styling (Modern Look) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4facfe, #00f2fe);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #00f2fe, #4facfe);
+}
+
+/* Selection Color (when user selects text) */
+::selection {
+  background: #4facfe;
+  color: white;
+}
+
+/* Responsive Typography */
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Prevent image drag issues */
+img {
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Small screen optimization */
+@media (max-width: 768px) {
+  #root {
+    padding: 20px 10px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+}
